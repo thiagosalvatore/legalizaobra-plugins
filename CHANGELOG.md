@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.4.0
+
+- Match the skills to the backend PR that adds the Mapa de obras and CRM tools. The
+  MCP server now lists 57 tools.
+- New skill `prospectar-obras`: search the Mapa de obras, add an obra to the CRM and
+  follow the client there. Only company accounts with an active plan can use it.
+- `visao-geral`: point to `prospectar-obras`, and confirm before taking a client off
+  the CRM.
+- CPF and CNPJ still never go through the chat.
+
 ## 0.3.5
 
 - The icon is now 1024×1024. The Anthropic directory needs at least 512px, and the

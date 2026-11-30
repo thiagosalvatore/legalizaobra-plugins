@@ -1,6 +1,6 @@
 # LegalizaObra
 
-Version: 0.3.5
+Version: 0.4.0
 
 LegalizaObra helps construction professionals regularize the INSS of construction
 works (obras) in Brazil. This plugin connects the assistant to your LegalizaObra
@@ -12,14 +12,16 @@ account, so you can run the whole process in a chat:
 - Request the client's procuração and send the obra and its pedreiros to eSocial.
 - Generate each month's DARF and download the guide.
 - Close an obra when the work ends.
+- Company accounts: find new obras in the public CNO register (Mapa de obras) and
+  follow clients in a CRM.
 
-Seven skills in Portuguese guide the assistant through each step. Before any
+Eight skills in Portuguese guide the assistant through each step. Before any
 official filing with the government, the assistant asks you to confirm. CPF and
 CNPJ never go through the chat: you enter them in the LegalizaObra app.
 
 You need a LegalizaObra account. Sign in with the email you use in the app.
 
-The plugin contains the MCP connection to the existing LegalizaObra service, seven
+The plugin contains the MCP connection to the existing LegalizaObra service, eight
 workflow skills and the app icon. It runs no local code. It sends requests only to
 the LegalizaObra MCP server below, and only with the account you sign in with. No
 replacement server, custom UI, credentials, or shared tokens.
@@ -81,6 +83,7 @@ plugin root.
 | `enviar-obra-ao-esocial` | Get the client's procuração and send the obra to eSocial. |
 | `gerar-guia-darf` | Generate and deliver each month's DARF. |
 | `encerrar-obra` | Change the end date, finalize the obra, explain SERO and CND. |
+| `prospectar-obras` | Find new obras in the Mapa de obras and follow clients in the CRM. |
 
 Each skill lives at `skills/<skill-name>/SKILL.md`, with a `name` that matches the
 folder. Portable hosts and Claude Code discover the `skills/` directory; only the

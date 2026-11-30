@@ -2,7 +2,7 @@
   "interface": {
     "displayName": "LegalizaObra",
     "shortDescription": "Regularize your obra's INSS",
-    "longDescription": "Connect LegalizaObra to chat to regularize the INSS of construction works in Brazil: register clients and obras, add pedreiros to each obra, simulate INSS costs, send obras to eSocial and generate each month's DARF. CPF and CNPJ never go through the chat: the user enters them in the app. Bundled skills teach the agent each workflow step by step.",
+    "longDescription": "Connect LegalizaObra to chat to regularize the INSS of construction works in Brazil: register clients and obras, add pedreiros to each obra, simulate INSS costs, send obras to eSocial and generate each month's DARF. Company accounts can also find new obras in the public CNO register and follow their clients in a CRM. CPF and CNPJ never go through the chat: the user enters them in the app. Bundled skills teach the agent each workflow step by step.",
     "developerName": "LegalizaObra",
     "category": "Productivity",
     "defaultPrompt": [
@@ -15,7 +15,8 @@
       "Manage pedreiros on an obra",
       "Simulate INSS and create quotes",
       "Send obras to eSocial",
-      "Generate the monthly DARF"
+      "Generate the monthly DARF",
+      "Find new obras and track clients in a CRM"
     ],
     "logo": "./assets/legalizaobra.png",
     "composerIcon": "./assets/legalizaobra.png",
@@ -26,8 +27,8 @@
     "brandColor": "#146971"
   },
   "name": "legalizaobra",
-  "version": "0.3.5",
-  "description": "Regularize the INSS of construction works in Brazil: manage clients, obras and pedreiros, simulate INSS costs, send obras to eSocial and generate the monthly DARF.",
+  "version": "0.4.0",
+  "description": "Regularize the INSS of construction works in Brazil: manage clients, obras and pedreiros, simulate INSS costs, send obras to eSocial, generate the monthly DARF, find new obras and follow clients in a CRM.",
   "author": {
     "name": "LegalizaObra",
     "url": "https://legalizaobra.com"
