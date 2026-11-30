@@ -30,14 +30,14 @@ A simulação calcula o INSS de uma obra antes de cadastrá-la. Ela mostra quant
 
 ## 3. Orçamento
 
-1. `create_quote_from_simulation(simulation_id, quote={…})` (com assinatura):
+1. `create_quote_from_simulation(simulation_id, quote={…})` (não precisa de assinatura):
    - Informe **um** dos dois: `client_id` (cliente existente) **ou** `client` (dados de um cliente novo: `full_name`, `type`, `email`, `phone`). O CPF/CNPJ do cliente é cadastrado no app.
    - `service_price` (> 0) é o preço do serviço do usuário. `description` é opcional.
    - Cada simulação tem um orçamento só ("Esta simulação já tem um orçamento").
    - O resultado traz `client_link`: o link público do orçamento para mandar ao cliente.
 2. Outras ações:
    - Listar: `list_quotes(limit, offset)`, mais novos primeiro.
-   - Mudar preço ou descrição: `update_quote(quote_id, changes={price?, description?})`.
+   - Mudar preço ou descrição: `update_quote(quote_id, changes={price?, description?})`. Não precisa de assinatura.
    - Excluir: `delete_quote(quote_id)`. Confirme antes.
    - PDF do orçamento: `list_templates(template_type="quote")` para achar o modelo, depois `get_quote_pdf_link(quote_id, template_id)`. O link vale 15 minutos.
 3. Quando o cliente fechar, crie a obra com `create_obra_from_quote` (skill `cadastrar-obra`).
@@ -47,6 +47,7 @@ A simulação calcula o INSS de uma obra antes de cadastrá-la. Ela mostra quant
 1. `list_templates(template_type="contract")` para escolher o modelo.
 2. Opcional: prévia com `get_contract_preview_link(quote_id, template_id)`.
 3. `send_contract_for_signature(contract={template_id, quote_id, message?})`. Regras:
+   - A conta precisa ter assinatura ativa.
    - O orçamento precisa ter cliente, com documento, e-mail e telefone. O documento é cadastrado no app.
    - O e-mail de quem assina pela conta tem que ser diferente do e-mail do cliente.
    - Só pode haver um contrato ativo por orçamento.

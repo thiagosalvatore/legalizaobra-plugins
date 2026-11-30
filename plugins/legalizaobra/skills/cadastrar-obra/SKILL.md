@@ -22,7 +22,7 @@ Toda obra precisa de um cliente (o dono da obra). Crie ou ache o cliente primeir
 
 ## 2. Obra
 
-Pré-requisitos: assinatura ativa e limite do plano. Se o plano já tem o máximo de obras em andamento, a criação falha ("maximum number of buildings in progress reached"). Explique ao usuário e ofereça finalizar uma obra concluída ou mudar de plano.
+Pré-requisitos: assinatura ativa e limite do plano. Se o plano já tem o máximo de obras em andamento, a criação falha ("Você atingiu o limite de obras em andamento do seu plano…"). Explique ao usuário e ofereça finalizar uma obra concluída ou mudar de plano.
 
 Chame `create_obra(obra={…})`:
 
@@ -50,7 +50,9 @@ Depois de criar, mostre ao usuário o resumo com `get_obra_inss_costs(obra_id)`:
 
 ### Caminho alternativo: a partir de um orçamento
 
-Se já existe um orçamento (veja a skill `simular-inss-e-orcamento`), use `create_obra_from_quote(quote_id, obra={name, cno?, automatic_esocial_transmission?})`. Datas, estado, áreas e concreto vêm da simulação. O orçamento precisa ter cliente.
+Se já existe um orçamento (veja a skill `simular-inss-e-orcamento`), use `create_obra_from_quote(quote_id, obra={name, cno?, automatic_esocial_transmission?})`. Datas, estado, áreas e concreto vêm da simulação. Pré-requisitos:
+- assinatura ativa e limite do plano, como em `create_obra`;
+- o orçamento precisa ter cliente, e o cliente precisa ter CPF/CNPJ, e-mail e telefone. Complete o e-mail e o telefone com `update_client`. Se faltar o CPF/CNPJ, peça ao usuário para cadastrar no app.
 
 ## 3. Alterar ou excluir
 

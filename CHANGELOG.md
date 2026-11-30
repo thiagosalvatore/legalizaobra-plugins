@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.5.0
+
+- Match the skills to backend PRs #101, #110, #111 and #139. The MCP server still
+  lists 57 tools.
+- `gerar-guia-darf`: show whether the Receita found the DARF payment
+  (`darf_paid_at`, `darf_payment_checked_at`, and `unpaid_darf_periods` in
+  `list_obras`). An overdue unpaid DARF is reissued with **Gerar nova guia** in the app.
+- `simular-inss-e-orcamento`: quotes can be created and edited without a subscription.
+  Sending a contract for signature needs one.
+- `cadastrar-obra`: `create_obra_from_quote` needs a subscription and a client with
+  CPF/CNPJ, e-mail and telefone. The plan's obra limit error is now in Portuguese.
+- `visao-geral`: without a subscription, the user can also make quotes.
+
 ## 0.4.0
 
 - Match the skills to the backend PR that adds the Mapa de obras and CRM tools. The
