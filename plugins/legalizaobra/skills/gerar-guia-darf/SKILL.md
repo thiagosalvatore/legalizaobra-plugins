@@ -13,10 +13,22 @@ Só funciona para obras já enviadas ao eSocial (skill `enviar-obra-ao-esocial`)
 - `payroll_id`: o id da folha do mês, usado nas outras ferramentas.
 - `has_darf`: se a DARF já foi gerada.
 - `esocial_transmitted_at`: quando a folha foi enviada ao eSocial.
+- `darf_paid_at` e `darf_payment_checked_at`: o pagamento da DARF (veja abaixo).
 - Valores: `salary`, `cpp_owed`, `fine` (multa), `mora`, `maed`, `inss_owed`.
 - `employee_payments`: um pagamento por pedreiro, com `payment_id` e `loaded_to_esocial`.
 
 A lista fica vazia enquanto a obra não foi enviada ao eSocial.
+
+### Pagamento da DARF
+
+O app consulta a Receita para saber se a DARF foi paga:
+- `darf_paid_at` preenchido: a Receita mostra o pagamento nesse dia.
+- Só `darf_payment_checked_at` preenchido: a consulta desse dia **não encontrou** o pagamento. Isso não quer dizer que o cliente não pagou. A Receita é consultada de novo a cada 7 dias.
+- Os dois vazios: o pagamento ainda não foi consultado.
+
+Para achar rápido os meses sem pagamento, use `list_obras`: `unpaid_darf_periods` lista, em cada obra, os meses com DARF gerada em que a Receita não encontrou o pagamento.
+
+**DARF vencida e não paga:** não serve mais para pagar. O usuário gera uma nova guia, com multa e juros, no botão **Gerar nova guia** do app (https://legalizaobra.com). Nenhuma ferramenta faz isso pelo chat.
 
 ## 2. (Opcional) Ajustar um pagamento antes de gerar a guia
 

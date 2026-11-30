@@ -1,6 +1,6 @@
 # LegalizaObra
 
-Version: 0.4.0
+Version: 0.5.0
 
 LegalizaObra helps construction professionals regularize the INSS of construction
 works (obras) in Brazil. This plugin connects the assistant to your LegalizaObra

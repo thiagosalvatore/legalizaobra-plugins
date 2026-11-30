@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "legalizaobra",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "description": "Regularize the INSS of construction works in Brazil: manage clients, obras and pedreiros, simulate INSS costs, send obras to eSocial, generate the monthly DARF, find new obras and follow clients in a CRM.",
   "author": {
     "name": "LegalizaObra",
@@ -99,7 +99,7 @@
         "countries": [
           "BR"
         ],
-        "release_notes": "Connects to the LegalizaObra MCP server and bundles eight workflow skills in Portuguese: account overview, clients and obras, INSS simulation and quotes, pedreiros, eSocial, monthly DARF, closing an obra, and finding new obras with the CRM. New in 0.4.0: the Mapa de obras and CRM tools for company accounts.",
+        "release_notes": "Connects to the LegalizaObra MCP server and bundles eight workflow skills in Portuguese: account overview, clients and obras, INSS simulation and quotes, pedreiros, eSocial, monthly DARF, closing an obra, and finding new obras with the CRM. New in 0.5.0: DARF payment status, and quotes without a subscription.",
         "translations": {
           "pt-BR": {
             "subtitle": "Regularize o INSS da sua obra",
