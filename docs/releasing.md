@@ -81,6 +81,11 @@ from `.claude-plugin/plugin.json`, and shows the plugin's `README.md` as the lis
 description. It blocks a plugin without a `LICENSE` or with a README under 40 words,
 and it blocks symbolic links and `.DS_Store` files in the plugin directory.
 
+The directory refuses a version that names a bundled image or font in a command, a
+hook, a script, or in backticks or a code block. This includes the plugin's
+`README.md` and skills. Describe the icon in plain words and never write its file
+name there. The tests check this for every Markdown file in the plugin.
+
 ## Public submission
 
 A public GitHub repository is not an OpenAI directory listing. Keep credentials,

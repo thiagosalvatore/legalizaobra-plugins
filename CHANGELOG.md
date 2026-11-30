@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.5.1
+
+- The Anthropic directory refused 0.5.0 because the plugin `README.md` wrote the
+  icon's file paths in backticks. Its policy holds any bundled image whose path
+  appears in a command, a script, or backticks or a code block. The README now
+  describes the icon without naming the file. A test fails if any Markdown file in
+  the plugin names a bundled image.
+- The Claude manifest's `icon` is now `./.claude-plugin/icon.png`, where the
+  directory looks for it. It is a copy of the OpenAI icon in `assets/`. When the
+  icon changes, render the SVG to both files.
+
 ## 0.5.0
 
 - Match the skills to backend PRs #101, #110, #111 and #139. The MCP server still
