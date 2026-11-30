@@ -1,6 +1,6 @@
 # LegalizaObra
 
-Version: 0.5.0
+Version: 0.5.1
 
 LegalizaObra helps construction professionals regularize the INSS of construction
 works (obras) in Brazil. This plugin connects the assistant to your LegalizaObra
@@ -34,8 +34,8 @@ replacement server, custom UI, credentials, or shared tokens.
 - `.claude-plugin/plugin.json`: Claude manifest, with the Anthropic directory
   listing fields (`icon`, `supportUrl`, `privacyPolicyUrl`, `termsOfServiceUrl`).
 - `.mcp.json`: MCP configuration (`type: http`) read by Codex and Claude Code.
-- `assets/legalizaobra.png`: 1024×1024 icon used as `logo`, `composerIcon` and Claude
-  `icon`. It is rendered from `assets/legalizaobra.svg`.
+- `assets/`: the app icon, 1024×1024, for OpenAI hosts. The Claude manifest has its
+  own copy in `.claude-plugin/`.
 - `skills/`: workflow skills, in pt-BR.
 - `LICENSE`: MIT, for the files in this package. The service has its own terms.
 
@@ -68,9 +68,9 @@ In Claude Code, sign in with `/mcp` in a session, or run
 
 ## Branding
 
-`assets/legalizaobra.png` is set as `logo` and `composerIcon` in the portable
-OpenAI interface and the compatibility interface. Paths are relative to this
-plugin root.
+The app icon is set as `logo` and `composerIcon` in the portable OpenAI interface
+and the compatibility interface, and as `icon` in the Claude manifest. Paths are
+relative to this plugin root.
 
 ## Skills
 
