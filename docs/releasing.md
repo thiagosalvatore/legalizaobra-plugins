@@ -57,7 +57,7 @@ claude plugin install legalizaobra@legalizaobra-plugins
 claude plugin details legalizaobra
 ```
 
-`details` should list seven skills and the `legalizaobra` MCP server. Remove the test
+`details` should list eight skills and the `legalizaobra` MCP server. Remove the test
 install with `claude plugin uninstall legalizaobra@legalizaobra-plugins` and
 `claude plugin marketplace remove legalizaobra-plugins`.
 

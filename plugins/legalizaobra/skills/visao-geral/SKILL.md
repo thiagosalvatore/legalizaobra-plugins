@@ -1,6 +1,6 @@
 ---
 name: visao-geral
-description: Ponto de partida para qualquer pedido sobre o LegalizaObra. Use para saber o que a conta pode fazer, entender a ordem do processo (cliente, obra, pedreiros, eSocial, DARF), acompanhar operações em andamento e decidir qual skill usar.
+description: Ponto de partida para qualquer pedido sobre o LegalizaObra. Use para saber o que a conta pode fazer, entender a ordem do processo (prospecção, cliente, obra, pedreiros, eSocial, DARF), acompanhar operações em andamento e decidir qual skill usar.
 ---
 
 # LegalizaObra — visão geral
@@ -20,6 +20,7 @@ Responda sempre em português, em linguagem simples. Use os termos do app (obra,
 
 | Etapa | Skill |
 |---|---|
+| Achar obras novas no Mapa de obras e acompanhar clientes no CRM (só contas de empresa) | `prospectar-obras` |
 | Simular o INSS e fazer orçamento | `simular-inss-e-orcamento` |
 | Cadastrar cliente e obra | `cadastrar-obra` |
 | Cadastrar pedreiros na obra | `gerenciar-pedreiros` |
@@ -44,7 +45,7 @@ Chamar a mesma ferramenta de novo enquanto a operação ainda roda devolve a mes
 Antes de chamar qualquer uma destas, explique o que vai acontecer e espere o "sim" do usuário:
 
 - **Envio oficial ao governo, não pode ser desfeito:** `send_obra_to_esocial`, `generate_month_guide`, `end_employment`, e `add_existing_employee_to_obra` quando a obra já está no eSocial.
-- **Apaga ou trava dados:** `finalize_obra`, `delete_obra`, `delete_client`, `delete_employee`, `remove_employee_from_obra`, `delete_quote`, `cancel_contract_signature`, e `change_obra_end_date` quando encurta uma obra que já está no eSocial.
+- **Apaga ou trava dados:** `finalize_obra`, `delete_obra`, `delete_client`, `delete_employee`, `remove_employee_from_obra`, `delete_quote`, `cancel_contract_signature`, `update_crm_card` com `stage: null` (tira o cliente do CRM), e `change_obra_end_date` quando encurta uma obra que já está no eSocial.
 
 ## O que só dá para fazer no app
 

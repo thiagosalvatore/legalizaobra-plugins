@@ -1,8 +1,8 @@
 {
   "name": "legalizaobra",
   "displayName": "LegalizaObra",
-  "version": "0.3.5",
-  "description": "Regularize the INSS of construction works in Brazil: manage clients, obras and pedreiros, simulate INSS costs, send obras to eSocial and generate the monthly DARF.",
+  "version": "0.4.0",
+  "description": "Regularize the INSS of construction works in Brazil: manage clients, obras and pedreiros, simulate INSS costs, send obras to eSocial, generate the monthly DARF, find new obras and follow clients in a CRM.",
   "author": {
     "name": "LegalizaObra",
     "url": "https://legalizaobra.com"
