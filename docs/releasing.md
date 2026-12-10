@@ -86,6 +86,11 @@ hook, a script, or in backticks or a code block. This includes the plugin's
 `README.md` and skills. Describe the icon in plain words and never write its file
 name there. The tests check this for every Markdown file in the plugin.
 
+The automated review cannot check images or fonts. It refuses a version that adds,
+changes or moves an image or font compared with the live version. Removing one is
+fine. The tests hold the plugin to the live set. To change the icon, update that set
+in the tests and expect a manual review or an appeal.
+
 ## Public submission
 
 A public GitHub repository is not an OpenAI directory listing. Keep credentials,
