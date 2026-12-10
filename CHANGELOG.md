@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.5.2
+
+- The Anthropic directory refused 0.5.1 because it added an image that the live
+  version (0.3.5) does not have. Its automated review cannot check images or fonts,
+  so a version must bundle exactly the ones the live version has.
+- The Claude manifest's `icon` is back on the icon in `assets/`, and the copy in
+  `.claude-plugin/` is gone. A test fails if the plugin bundles any image or font
+  other than the live set.
+
 ## 0.5.1
 
 - The Anthropic directory refused 0.5.0 because the plugin `README.md` wrote the

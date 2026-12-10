@@ -27,7 +27,7 @@
     "brandColor": "#146971"
   },
   "name": "legalizaobra",
-  "version": "0.5.1",
+  "version": "0.5.2",
   "description": "Regularize the INSS of construction works in Brazil: manage clients, obras and pedreiros, simulate INSS costs, send obras to eSocial, generate the monthly DARF, find new obras and follow clients in a CRM.",
   "author": {
     "name": "LegalizaObra",

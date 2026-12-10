@@ -10,8 +10,10 @@ MCP_ENDPOINT = "https://api.legalizaobra.com/mcp"
 FIRST_DEFAULT_PROMPT = "Show me what I can do with my LegalizaObra account."
 OPENAI_LISTING_URLS = ("websiteURL", "supportURL", "privacyPolicyURL", "termsOfServiceURL")
 CLAUDE_DIRECTORY_MIN_ICON_PIXELS = 512
-CLAUDE_DIRECTORY_ICON = "./.claude-plugin/icon.png"
+CLAUDE_DIRECTORY_ICON = "./assets/legalizaobra.png"
 IMAGE_SUFFIXES = (".png", ".jpg", ".jpeg", ".gif", ".webp", ".svg")
+FONT_SUFFIXES = (".woff", ".woff2", ".ttf", ".otf")
+LIVE_DIRECTORY_MEDIA = {"assets/legalizaobra.png", "assets/legalizaobra.svg"}
 SHARED_IDENTITY_FIELDS = ("name", "version", "description", "author", "homepage", "keywords", "repository", "license")
 
 
@@ -121,6 +123,14 @@ class PluginPackageTests(unittest.TestCase):
         width, height = png_size(PLUGIN / load(".claude-plugin/plugin.json")["icon"])
         self.assertEqual(width, height)
         self.assertGreaterEqual(width, CLAUDE_DIRECTORY_MIN_ICON_PIXELS)
+
+    def test_plugin_bundles_only_the_live_images(self):
+        media = {
+            path.relative_to(PLUGIN).as_posix()
+            for path in PLUGIN.rglob("*")
+            if path.suffix.lower() in IMAGE_SUFFIXES + FONT_SUFFIXES
+        }
+        self.assertEqual(media, LIVE_DIRECTORY_MEDIA)
 
     def test_plugin_text_never_names_a_bundled_image(self):
         image_names = {path.name for path in PLUGIN.rglob("*") if path.suffix.lower() in IMAGE_SUFFIXES}
